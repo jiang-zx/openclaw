@@ -82,11 +82,10 @@ OpenClaw 可以从以下来源获取凭据：
 - **Brave Search API**：`BRAVE_API_KEY` 或 `tools.web.search.apiKey`
 - **Perplexity**（通过 OpenRouter）：`PERPLEXITY_API_KEY` 或 `OPENROUTER_API_KEY`
 
-**Brave 免费套餐（额度充裕）：**
+**Brave 计划说明：**
 
-- **每月 2,000 次请求**
-- **每秒 1 次请求**
-- **需要信用卡**进行验证（除非升级否则不会收费）
+- 目前新用户通常需要选择付费方案。
+- 旧账户可能仍保留历史免费额度；请以 Brave 控制台显示为准。
 
 请参阅[网页工具](/tools/web)。
 
